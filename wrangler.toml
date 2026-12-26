@@ -12,3 +12,5 @@ enabled = true
 
 [vars]
 PROXYIP = "proxyip.cmliussss.net"
+DEBUG = "1"
+OFF_LOG = "1"
